@@ -24,3 +24,7 @@ myDropzone.on('sending', function (file, xhr, formData) {
     formData.append("_token", token);
 })
 ```
+
+## Issues
+
+- Success event response text empty (Dropzone issue) - https://github.com/pionl/laravel-chunk-upload/issues/41
