@@ -2,12 +2,16 @@ There are 2 options how to create a controller:
 
 1. Using [depedency injection](#depedency-injection) (the easiest way)
 2. [Custom initialization](#custom-initialization) - passing `$request` with file index.
+3. [Custom handler](https://github.com/pionl/laravel-chunk-upload/wiki/custom-handler) - implement your own logic
 
 In the example we are using method `saveFile` which moves chunk file to final destination. More about saving [here](#saving).
+
 
 ## Depedency injection
 
 Depedency injection will automatically use first file in the request and will detect which front end implementation is used to handle the file upload.
+
+**If you want to speed up the detection**, update your config with a list of handlers you want to use `handlers.override` (example found in config file).
 
 ```php
 /**
@@ -160,5 +164,4 @@ Required only if not using `move` function on the chunk file.
 You need to use cloud? Read more [here](https://github.com/pionl/laravel-chunk-upload/wiki/Saving-to-Cloud).
 
 Now you need to [choose a route](https://github.com/pionl/laravel-chunk-upload/wiki/routing).
-
 
