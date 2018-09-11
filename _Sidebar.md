@@ -10,8 +10,9 @@
 	- [DropZone](https://github.com/pionl/laravel-chunk-upload/wiki/dropzone)
 	- [ng-file-upload](https://github.com/pionl/laravel-chunk-upload/wiki/ng-file-upload)
 - Advanced
+	- [Custom handlers](https://github.com/pionl/laravel-chunk-upload/wiki/custom-handler)
 	- [Config](https://github.com/pionl/laravel-chunk-upload/wiki/config)
 	- [Cross domain requests](https://github.com/pionl/laravel-chunk-upload/wiki/Cross-domain-requests)
 	- [Saving to cloud](https://github.com/pionl/laravel-chunk-upload/wiki/Saving-to-Cloud)
-	- [Providers/Handlers](https://github.com/pionl/laravel-chunk-upload/wiki/More)
+	- [File receiver](https://github.com/pionl/laravel-chunk-upload/wiki/More)
 	- [Cleaning old chunks](https://github.com/pionl/laravel-chunk-upload/wiki/command)
