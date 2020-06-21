@@ -31,7 +31,7 @@ myDropzone.on('sending', function (file, xhr, formData) {
 
 Change the onload callback for xhr request to catch the correct response.
 
-```
+```javascript
 // Append token to the request - required for web routes
 myDropzone.on('sending', function (file, xhr, formData) {
     formData.append("_token", token);
