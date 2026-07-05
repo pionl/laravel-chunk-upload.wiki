@@ -7,7 +7,7 @@
 	- [jQuery-File-Upload](https://github.com/pionl/laravel-chunk-upload/wiki/jquery-file-upload)
 	- [Plupload](https://github.com/pionl/laravel-chunk-upload/wiki/plupload)
 	- [resumable.js](https://github.com/pionl/laravel-chunk-upload/wiki/resumable-js)
-        - [flow.js](https://github.com/pionl/laravel-chunk-upload/wiki/FlowJS)
+	- [flow.js](https://github.com/pionl/laravel-chunk-upload/wiki/FlowJS)
 	- [DropZone](https://github.com/pionl/laravel-chunk-upload/wiki/dropzone)
 	- [ng-file-upload](https://github.com/pionl/laravel-chunk-upload/wiki/ng-file-upload)
 - Advanced
